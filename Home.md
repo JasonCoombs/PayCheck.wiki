@@ -12,6 +12,6 @@ As expected, attempting to send Eth directly to RedeemC was rejected:
 
 ![](https://github.com/JasonCoombs/PayCheck/blob/master/RedeemC%20contract%20test%201.png)
 
-After setting the staff address for the RedeemB contract, attempted to call RedeemA from the staff wallet (rejected, as expected):
+After setting the staff address for the RedeemB contract, attempted to call RedeemA from the staff wallet (rejected, as expected, because RedeemB's RedeemA function can only be called by owner not by staff):
 
 ![](https://github.com/JasonCoombs/PayCheck/blob/master/redeemB%20test%20func%20redeemA.png)
