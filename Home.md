@@ -11,3 +11,7 @@ Testing with [Ethereum Wallet win64 0.7.4](https://github.com/ethereum/mist/rele
 As expected, attempting to send Eth directly to RedeemC was rejected:
 
 ![](https://github.com/JasonCoombs/PayCheck/blob/master/RedeemC%20contract%20test%201.png)
+
+After setting the staff address for the RedeemB contract, attempted to call RedeemA from the staff wallet (rejected, as expected):
+
+![](https://github.com/JasonCoombs/PayCheck/blob/master/redeemB%20test%20func%20redeemA.png)
