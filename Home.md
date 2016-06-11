@@ -1,0 +1,9 @@
+Welcome to the PayCheck wiki!
+
+Testing with Ethereum Wallet win64 0.7.4 produces the following:
+
+![](https://github.com/JasonCoombs/PayCheck/blob/master/RedeemB%20contract%20deployed%201.png)
+
+![](https://github.com/JasonCoombs/PayCheck/blob/master/RedeemB%20contract%20deployed%202.png)
+
+![](https://github.com/JasonCoombs/PayCheck/blob/master/RedeemB%20contract%20deployed%203.png)
