@@ -1,6 +1,6 @@
 Welcome to the PayCheck wiki!
 
-Testing with Ethereum Wallet win64 0.7.4 produces the following:
+Testing with [Ethereum Wallet win64 0.7.4](https://github.com/ethereum/mist/releases) produces the following:
 
 ![](https://github.com/JasonCoombs/PayCheck/blob/master/RedeemB%20contract%20deployed%201.png)
 
