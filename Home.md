@@ -7,3 +7,7 @@ Testing with [Ethereum Wallet win64 0.7.4](https://github.com/ethereum/mist/rele
 ![](https://github.com/JasonCoombs/PayCheck/blob/master/RedeemB%20contract%20deployed%202.png)
 
 ![](https://github.com/JasonCoombs/PayCheck/blob/master/RedeemB%20contract%20deployed%203.png)
+
+As expected, attempting to send Eth directly to RedeemC was rejected:
+
+![](https://github.com/JasonCoombs/PayCheck/blob/master/RedeemC%20contract%20test%201.png)
